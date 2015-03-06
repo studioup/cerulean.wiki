@@ -58,6 +58,9 @@ this function is available only if you have Advanced Custom Field installed it's
 `$field `is mandatory;
 `$size` is `full` by default;
 
+***
+
+
 `<?php  get_sub_field_img( $field, $size ) ?>`
 
 this function is available only if you have Advanced Custom Field installed and it's meant to return the uri of an image given the sub field name(inside a repeat field) and an optional size
