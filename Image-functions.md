@@ -5,7 +5,9 @@ Cerulean has some function to speed up your work with images:
 `<?php  get_the_post_thumbnail_src( $post_id, $size ) ?>`
 
 this function will act like wordpress `native get_the_post_thumbnail()` but it will return only the uri of the image 
+
 `$post_id `is` $post->ID` by default;
+
 `$size` is `full` by default;
 
 
