@@ -1,7 +1,7 @@
 1 - It's possible to block cookies from iframes using php by wrapping them like this:
 
 ```
-<?php if(cookie_enabled()) {  ?>
+<?php if(cookie_consent()) {  ?>
     Content to block like a twitter widget
 <?php } ?>
 ```
